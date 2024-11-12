@@ -1,5 +1,6 @@
 # Overview
-## Welcome to the lixti wiki!
+
+Welcome to the lixti wiki!
 
 ![Lixti - social media share](https://github.com/user-attachments/assets/a6707a40-cb9d-4a93-97a9-af5775333f63)
 
