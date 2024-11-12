@@ -1,8 +1,9 @@
 <div align="center">
-<img src="https://github.com/user-attachments/assets/dd1a0bd7-4105-4ec5-a29c-74017a6255ce" height="70" alt="lixti logo"/>
-<div style="padding-bottom:100px">
-<a href="https://linkedin.com/in/mihajlo.kragujevski" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mihajlo.kragujevski" height="20" width="30" /></a>
-<a href="https://instagram.com/kmihajlo__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="kmihajlo__" height="20" width="30" /></a>
-<a href="https://medium.com/@kmihajlo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@kmihajlo" height="20" width="30" /></a>
-</div>
+  <img src="https://github.com/user-attachments/assets/dd1a0bd7-4105-4ec5-a29c-74017a6255ce" height="80" alt="lixti logo"/>
+  <div style="padding-bottom:100px">&nbsp;
+  <p><a target="_blank" href="https://www.linkedin.com/in/mihajlo-kragujevski" style="display: inline-block;"><img 
+    src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin" /></a>
+     <a target="_blank" href="https://www.instagram.com/kmihajlo__" style="display: inline-block;"><img src="https://img.shields.io/badge/instagram-logo?style=for-the-badge&logo=instagram&logoColor=white&color=%23F35369" alt="instagram" /></a>
+     <a target="_blank" href="https://medium.com/@kmihajlo" style="display: inline-block;"><img src="https://img.shields.io/badge/medium-logo?style=for-the-badge&logo=medium&logoColor=white&color=black" alt="medium" /></a></p>
+  </div>
 </div>
