@@ -8,3 +8,9 @@ My idea with this project is to showcase modern architectural principles like mi
 
 Tech stack: 
 Java, Spring, ReactJs, Typescript, MongoDB, PostgreSQL, Kafka
+
+# System Design
+/ 
+
+# Quality Assurance
+/
